@@ -27,7 +27,7 @@ The **Content Type Builder** in Strapi allows administrators to:
 Access it in the Strapi dashboard:
 
 **Content-Type Builder**  
-<img width="1892" height="1093" alt="image" src="https://github.com/user-attachments/assets/7795990c-704a-4cc1-b09f-ac1251ce5c67" />
+<img src="https://github.com/user-attachments/assets/7795990c-704a-4cc1-b09f-ac1251ce5c67" style="max-width:100%; height:auto;" />
 
 ## 📂 Content Manager
 
@@ -35,8 +35,8 @@ The **Content Manager** is where users **create, edit, translate, and publish co
 
 Access it in the Strapi dashboard:
 
-**Content Manager**  
-<img width="1918" height="1097" alt="image" src="https://github.com/user-attachments/assets/5c480d29-1fe3-42f0-814c-e57bb1ac2fdd" />
+**Content Manager**
+<img src="https://github.com/user-attachments/assets/5c480d29-1fe3-42f0-814c-e57bb1ac2fdd" style="max-width:100%; height:auto;" />
 
 Here you can:
 
