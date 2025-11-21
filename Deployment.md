@@ -66,7 +66,7 @@ PUBLIC_URL="tobemodified"
 
 Some variables are only necessary in production (for example PUBLIC_URL or WEBHOOKS_POPULATE_RELATIONS). However, the secrets, database values, and basic server configuration must always be set before deployment.
 
-##2️⃣ Request Access to Strapi
+## 2️⃣ Request Access to Strapi
 
 Once your .env file is configured, contact a Strapi administrator and request:
 - Access to the Strapi admin dashboard
