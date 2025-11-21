@@ -86,8 +86,6 @@ If you want to run containers in the background, add the ```-d``` flag:
 
 Once the container is running, open the [**Admin Panel**](http://localhost:1337/admin). Login using the credentials you received from the admin team.
 
-````markdown
-
 ## 🔁 Production Deployment (VPS)
 
 Deploying the backend on the VPS is fully automated through **CI/CD**.
@@ -118,8 +116,6 @@ If the deployment fails or the backend does not start correctly:
 ````
 
 Everything is already configured, and no modification should be needed.
-
----
 
 ### 📁 Production Folder Overview
 
