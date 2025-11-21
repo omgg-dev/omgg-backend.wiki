@@ -29,7 +29,7 @@ Access it in the Strapi dashboard:
 **Content-Type Builder**  
 <img src="https://github.com/user-attachments/assets/7795990c-704a-4cc1-b09f-ac1251ce5c67" style="max-width:100%; height:auto;" />
 
-## 📂 Content Manager
+### Content Manager
 
 The **Content Manager** is where users **create, edit, translate, and publish content** based on the structures defined in the Content Type Builder.
 
@@ -44,7 +44,7 @@ Here you can:
 - Save drafts or publish content
 - Create content for multiple languages
 
-## 🖼 Media Library
+### Media Library
 
 The **Media Library** stores all uploads:
 
@@ -72,15 +72,9 @@ Here is the recommended structure inside Strapi:
 └── Other
     └──Icons
 ```
-
 Having consistent organization makes it much easier for both the backend and frontend to retrieve the correct files via predictable paths.
 
-📍 *(Screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
-
----
-
-# 🚫 Deployment Section
+### Deployment Section
 
 The **Deployment** section visible in Strapi’s navbar is **not used in our setup**, because deployment is handled through:
 
@@ -92,13 +86,14 @@ Feel free to ignore that section.
 
 ---
 
-# 🧩 Creating a New Single Type
+## 🧩 Creating a New Single Type
 
 A **Single Type** in Strapi represents content that exists **only once**, such as:
 
 - Homepage
 - About page
 - Contact page
+- Global (Footer, Header, etc...)
 
 It provides:
 
@@ -108,13 +103,12 @@ It provides:
 
 ---
 
-## 🛠 Creating the Single Type
+### Creating the Single Type
 
 1. Go to:
 
-> **Content-Type Builder**  
-> *(screenshot placeholder)*  
-> 👉 **[INSERT SCREENSHOT HERE]**
+**Content-Type Builder**  
+<img width="313" height="1065" alt="image" src="https://github.com/user-attachments/assets/09e3627e-051e-4cc7-ae3d-bc8ed41a16f0" />
 
 2. Click **`+` next to “Single Types”**
 3. Give it a name — e.g., `Home Page`, `Contact`, `Legal`
@@ -130,45 +124,37 @@ Now you can add fields such as:
 
 ---
 
-# 💠 Using Dynamic Zones
+### Using Dynamic Zones
 
 If you need more flexibility:
 
 - Add a **Dynamic Zone**
 - This allows you to mix different predefined blocks on the page
 
-📍 Example: a homepage might include:
+Example: a homepage might include:
 
 - Hero banner  
 - About section  
 - Game carousel  
 - Newsletter form
 
-*(screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
-
 ## What is a Dynamic Zone?
 
 A **Dynamic Zone** is a flexible area where editors can choose which components appear and in which order.  
-You can:
 
-- Reuse existing components, or
+You can:
+- Reuse existing components
 - Create new ones
 
-When creating new components:
+### Creating new components
 
-### Naming convention
-
-```
-
-<name>Section
-
-```
+Naming convention is ```<name>Section```.
 
 Example:
-
 - `HeroSection`
 - `NewsletterSection`
+
+You must specify the ```Layout``` category if it is a component. Please refer to the already existing components to see which category you want to specify.
 
 After creating a new frontend block, you may need to register it inside:
 
@@ -177,17 +163,16 @@ After creating a new frontend block, you may need to register it inside:
 
 ---
 
-# 📝 Filling the Content
+### Filling the Content
 
 Once the structure is created:
 
 1. Go to:
 
-> **Content Manager**  
-> *(screenshot placeholder)*  
-> 👉 **[INSERT SCREENSHOT HERE]**
+**Content Manager**
+<img width="313" height="1065" alt="image" src="https://github.com/user-attachments/assets/1a59f76a-4048-4424-a106-b975f7f3cfdb" />
 
-2. Select your new Single Type
+2. Select your new Single Type, in our case Lading Page
 3. Enter the content
 4. Click **Save**
 
@@ -196,23 +181,20 @@ Save often! If your session expires, you may lose unsaved changes.
 
 ---
 
-# 🌍 Internationalization (i18n)
+## 🌍 Internationalization (i18n)
 
 You can create translated versions of any Single Type.
 
-## Enable i18n for the Type
+### Enable i18n for the Type
 
 1. Go back to **Content-Type Builder**
-2. Open your Single Type
+2. Open your Single Type or your collective type
 3. Go to **Advanced Settings**
 4. Enable **Internationalization**
 
-*(screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
+<img src="https://github.com/user-attachments/assets/851025bc-e428-421d-8381-c8a433a8a648" style="max-width:100%; height:auto;" />
 
----
-
-## Creating Translations
+### Creating Translations
 
 1. Return to **Content Manager**
 2. Select your entry
@@ -220,17 +202,16 @@ You can create translated versions of any Single Type.
 
 > `+ Add new locale`
 
-*(screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
-
 ### Speeding up translation
 
-Click the **💗 “copy fields” icon** to duplicate content from another language.  
-Then just translate text values instead of recreating everything.
+Click the **“fill in from another local” icon** to duplicate content from another language.  
 
+<img src="https://github.com/user-attachments/assets/bf6d41f2-5108-42a3-b7d3-362f80d22154" style="max-width:100%; height:auto;" />
+
+Then just translate text values instead of recreating everything.
 ---
 
-# 🎮 Creating a New Game Entry (Full Example)
+## 🎮 Creating a New Game Entry (Full Example)
 
 Go to:
 
