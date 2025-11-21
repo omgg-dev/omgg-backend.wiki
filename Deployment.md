@@ -22,15 +22,15 @@ Most of these files are self-documented, so do not hesitate to open and explore 
 
 ---
 
-# 🚀 Local Deployment (Development Environment)
+## 🚀 Local Deployment (Development Environment)
 
-## 1️⃣ Environment Setup
+### 1️⃣ Environment Setup
 
 First, inspect `.env.example`. It contains configuration values required for the local environment.
 
 You will need the development team to provide the correct `.env` values before installing and running the project.
 
-### Example `.env.example`
+Example **`.env.example`**
 
 ```env
 NODE_ENV="" # production or development
@@ -66,14 +66,14 @@ PUBLIC_URL="tobemodified"
 
 Some variables are only necessary in production (for example PUBLIC_URL or WEBHOOKS_POPULATE_RELATIONS). However, the secrets, database values, and basic server configuration must always be set before deployment.
 
-## 2️⃣ Request Access to Strapi
+### 2️⃣ Request Access to Strapi
 
 Once your .env file is configured, contact a Strapi administrator and request:
 - Access to the Strapi admin dashboard
 - Your login credentials (you may receive an email invitation to set your password)
 You will need these credentials once the backend is running locally.
 
-## 3️⃣ Start Docker (Local Development)
+### 3️⃣ Start Docker (Local Development)
 
 Run the following command in the root folder to start the backend:
 ```bash
@@ -82,19 +82,19 @@ docker compose --env-file .env -f docker-compose.yml up postgresql strapiDev
 
 If you want to run containers in the background, add the ```-d``` flag:
 
-## 4️⃣ Access Strapi
+### 4️⃣ Access Strapi
 
 Once the container is running, open the [**Admin Panel**](http://localhost:1337/admin). Login using the credentials you received from the admin team.
 
 ````markdown
 
-# 🔁 Production Deployment (VPS)
+## 🔁 Production Deployment (VPS)
 
 Deploying the backend on the VPS is fully automated through **CI/CD**.
 
 ---
 
-## ✔ Standard Deployment Flow
+### ✔ Standard Deployment Flow
 
 1. Make a **Pull Request from `dev` to `main`**
 2. The CI/CD pipeline:
@@ -107,7 +107,7 @@ No manual intervention is normally required.
 
 ---
 
-## ❗ If Something Goes Wrong
+### ❗ If Something Goes Wrong
 
 If the deployment fails or the backend does not start correctly:
 
@@ -121,7 +121,7 @@ Everything is already configured, and no modification should be needed.
 
 ---
 
-## 📁 Production Folder Overview
+### 📁 Production Folder Overview
 
 ```
 /
@@ -140,9 +140,9 @@ docker logs <container_name>
 
 ---
 
-# 🌐 Nginx Proxy Manager
+## 🌐 Nginx Proxy Manager
 
-## What is Nginx Proxy Manager?
+### What is Nginx Proxy Manager?
 
 **Nginx Proxy Manager** is a web interface that allows you to easily manage **Nginx reverse proxies**.
 
@@ -160,7 +160,7 @@ It is used to route traffic for both:
 
 ---
 
-## Why do we use it?
+### Why do we use it?
 
 * Provides a **GUI instead of manual Nginx configuration**
 * Enables **automatic HTTP → HTTPS redirection**
@@ -169,7 +169,7 @@ It is used to route traffic for both:
 
 ---
 
-## 🔐 Access the Dashboard
+### 🔐 Access the Dashboard
 
 ```
 http://91.134.33.129:8081/login
@@ -179,7 +179,7 @@ Credentials are shared only with authorized team members.
 
 ---
 
-# 📞 Need Help?
+## 📞 Need Help?
 
 For further explanations or technical support, please contact:
 
