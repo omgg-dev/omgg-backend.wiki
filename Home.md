@@ -5,5 +5,6 @@ Welcome to the wiki of the [**OMGG - Backend**](https://github.com/omgg-dev/omgg
 ## 📑 Table of Contents
 
 - [Deployment Guide](Deployment)
+- [Strapi Guide](Strapi)
 
 ---
