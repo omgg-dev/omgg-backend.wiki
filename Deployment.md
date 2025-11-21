@@ -85,3 +85,105 @@ If you want to run containers in the background, add the ```-d``` flag:
 ## 4️⃣ Access Strapi
 
 Once the container is running, open the [**Admin Panel**](http://localhost:1337/admin). Login using the credentials you received from the admin team.
+
+````markdown
+
+# 🔁 Production Deployment (VPS)
+
+Deploying the backend on the VPS is fully automated through **CI/CD**.
+
+---
+
+## ✔ Standard Deployment Flow
+
+1. Make a **Pull Request from `dev` to `main`**
+2. The CI/CD pipeline:
+   - Builds a new Docker image
+   - Pushes it to the server
+   - Stops and removes the existing container
+   - Restarts the backend with the new version
+
+No manual intervention is normally required.
+
+---
+
+## ❗ If Something Goes Wrong
+
+If the deployment fails or the backend does not start correctly:
+
+### Run the local deployment script (on the VPS)
+
+```bash
+~/omgg-backend/deploy.sh
+````
+
+Everything is already configured, and no modification should be needed.
+
+---
+
+## 📁 Production Folder Overview
+
+```
+/
+├── .env.prod
+├── deploy.sh
+├── docker-compose.prod.yml
+└── public/
+```
+
+If logs are needed, you can use:
+
+```bash
+docker ps
+docker logs <container_name>
+```
+
+---
+
+# 🌐 Nginx Proxy Manager
+
+## What is Nginx Proxy Manager?
+
+**Nginx Proxy Manager** is a web interface that allows you to easily manage **Nginx reverse proxies**.
+
+It simplifies:
+
+* Domain and virtual host setup
+* SSL certificate generation (Let’s Encrypt)
+* HTTPS redirection
+* Routing traffic to Docker services
+
+It is used to route traffic for both:
+
+* **OMGG Website (Frontend)**
+* **OMGG Backend (Strapi)**
+
+---
+
+## Why do we use it?
+
+* Provides a **GUI instead of manual Nginx configuration**
+* Enables **automatic HTTP → HTTPS redirection**
+* Allows management of multiple services on a single VPS
+* Supports **automatic certificate renewal**
+
+---
+
+## 🔐 Access the Dashboard
+
+```
+http://91.134.33.129:8081/login
+```
+
+Credentials are shared only with authorized team members.
+
+---
+
+# 📞 Need Help?
+
+For further explanations or technical support, please contact:
+
+**@jovanhillion**
+
+```
+```
