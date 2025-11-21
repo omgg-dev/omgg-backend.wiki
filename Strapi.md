@@ -138,7 +138,7 @@ Example: a homepage might include:
 - Game carousel  
 - Newsletter form
 
-## What is a Dynamic Zone?
+### What is a Dynamic Zone?
 
 A **Dynamic Zone** is a flexible area where editors can choose which components appear and in which order.  
 
