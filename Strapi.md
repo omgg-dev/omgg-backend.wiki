@@ -5,7 +5,7 @@ It is designed for technical and non-technical contributors who need to update o
 
 ---
 
-# 📖 What is Strapi?
+## 📖 What is Strapi?
 
 **Strapi** is an open-source **Headless CMS** that allows you to:
 
@@ -16,35 +16,27 @@ It is designed for technical and non-technical contributors who need to update o
 
 Within OMGG, Strapi powers the **backend of the website**, providing dynamic and multilingual content pulled directly by the Next.js frontend.
 
----
-
-# 🧱 Content Type Builder
+### Content Type Builder
 
 The **Content Type Builder** in Strapi allows administrators to:
 
 - Create new content structures (single types, collection types, components)
 - Add fields (text, media, relations, dynamic zones, etc.)
-- Configure advanced settings such as internationalization
+- Configure advanced settings such as [internationalization](todosetlink)
 
-📍 Access it in the Strapi dashboard:
+Access it in the Strapi dashboard:
 
-> **Content-Type Builder**  
->  
-> *(screenshot placeholder)*  
-> 👉 **[INSERT SCREENSHOT HERE]**
+**Content-Type Builder**  
+<img width="1892" height="1093" alt="image" src="https://github.com/user-attachments/assets/7795990c-704a-4cc1-b09f-ac1251ce5c67" />
 
----
-
-# 📂 Content Manager
+## 📂 Content Manager
 
 The **Content Manager** is where users **create, edit, translate, and publish content** based on the structures defined in the Content Type Builder.
 
-Navigate to:
+Access it in the Strapi dashboard:
 
-> **Content Manager**  
->  
-> *(screenshot placeholder)*  
-> 👉 **[INSERT SCREENSHOT HERE]**
+**Content Manager**  
+<img width="1918" height="1097" alt="image" src="https://github.com/user-attachments/assets/5c480d29-1fe3-42f0-814c-e57bb1ac2fdd" />
 
 Here you can:
 
@@ -52,9 +44,7 @@ Here you can:
 - Save drafts or publish content
 - Create content for multiple languages
 
----
-
-# 🖼 Media Library
+## 🖼 Media Library
 
 The **Media Library** stores all uploads:
 
@@ -62,28 +52,25 @@ The **Media Library** stores all uploads:
 - Files (ZIP, EXE, APK, etc.)
 - Videos
 
-To keep things clean and manageable, we use an organized folder tree.
+To keep things clean and manageable, we use an organized folder tree. Assets must be uploaded into the correct folders depending on the project.  
 
----
-
-## 📁 Asset Folder Structure
-
-Assets must be uploaded into the correct folders depending on the project.  
 Here is the recommended structure inside Strapi:
 
-```
-
+```cpp
 /
+├── OMGG                       // OMGG medias
 ├── games
 │   ├── <game-name>
-│   │   ├── gallery
-│   │   ├── hero
-│   │   ├── illustration
-│   │   └── …
-├── icons
-├── global
-└── other
-
+│   │    …
+│   │   └── gallery            // Gallery of the vide game
+├── Attestants
+├── Companies
+├   └── <company-name>
+├── Articles                   // Contains all the covers of each articles with the title of the article
+│   ├── /Covers
+│   └── /<name_of_the_article> // For additionnal medias
+└── Other
+    └──Icons
 ```
 
 Having consistent organization makes it much easier for both the backend and frontend to retrieve the correct files via predictable paths.
