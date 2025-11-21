@@ -63,3 +63,12 @@ DATABASE_SSL_REJECT_UNAUTHORIZED=false
 WEBHOOKS_POPULATE_RELATIONS=false
 PUBLIC_URL="tobemodified"
 ```
+
+Some variables are only necessary in production (for example PUBLIC_URL or WEBHOOKS_POPULATE_RELATIONS). However, the secrets, database values, and basic server configuration must always be set before deployment.
+
+##2️⃣ Request Access to Strapi
+
+Once your .env file is configured, contact a Strapi administrator and request:
+- Access to the Strapi admin dashboard
+- Your login credentials (you may receive an email invitation to set your password)
+You will need these credentials once the backend is running locally.
