@@ -209,16 +209,16 @@ Click the **“fill in from another local” icon** to duplicate content from an
 <img src="https://github.com/user-attachments/assets/bf6d41f2-5108-42a3-b7d3-362f80d22154" style="max-width:100%; height:auto;" />
 
 Then just translate text values instead of recreating everything.
+
 ---
 
 ## 🎮 Creating a New Game Entry (Full Example)
 
 Go to:
 
-> **Content Manager → Game → Create new**
+> **Content Manager → Game → Create new entry**
 
 Because games reference other types, you may need to create:
-
 - Platforms
 - Genres
 - Galleries
@@ -226,75 +226,51 @@ Because games reference other types, you may need to create:
 
 Below is the step-by-step process.
 
----
-
-# 🕹 Creating a New Platform
+### Creating a New Platform
 
 Platforms are **not translated**, so no i18n needed.
 
 Fields include:
+- name
+- slug
+- games
+- icon
 
-- Name
-- Logo or icon
-- Optional link for later usage
+<img style="max-width:100%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/6f24a9de-4051-44aa-80e6-76d207e4ad5f" />
 
 For icons, we use **React Icons**.  
 Find the correct identifier here:
+- [ri](https://react-icons.github.io/react-icons/icons/ri/)
+- [fa6](https://react-icons.github.io/react-icons/icons/fa6/)
+- [si](https://react-icons.github.io/react-icons/icons/si/)
 
-- https://react-icons.github.io/react-icons/icons/ri/
-- https://react-icons.github.io/react-icons/icons/fa6/
-- https://react-icons.github.io/react-icons/icons/si/
-
-Example:
-
-```
-
-ri-steam-fill
-
-```
+Example: ```ri RiWindowsFill```
 
 When saved, the frontend will process the icon automatically.
 
 ---
 
-# 🏷 Creating a New Genre
+### Creating a New Genre
 
 If a genre does not exist:
-
-1. Create a new entry
-2. **Enable internationalization**
+1. Create a relation
+2. **create the entry**
 3. Add entries for each language
 
-Slug rules:
+Fields include:
+- name
+- slug
+- games
 
-```
-
-lowercase
-spaces → underscores
-
-```
-
-Example:
-
-```
-
-first_person_shooter
-
-```
-
+Slug rules: ```lowercase and spaces → underscores```
+Example: ```first_person_shooter```
 Once created, assign it to your game entry.
 
----
-
-# 🖼 Creating the Gallery
+### Creating the Gallery
 
 Images should be stored properly in the media library:
 
-```
-
-games/<game-name>/gallery
-
-```
+```games/<game-name>/gallery```
 
 Examples of accepted media:
 
@@ -303,37 +279,25 @@ Examples of accepted media:
 - `.png`
 - `.jpg`
 
-*(screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
+<img style="max-width:100%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/f0d0d51f-a18b-483f-9b49-b34d84631a8a" />
 
 ---
 
-# ⬇ Creating the Download Entry
+### Creating the Download Entry
 
 A download entry represents the **link used to download the game**.
 
-Example (from Vermines):
+Example (from Vermines): ```[Github Link](https://github.com/EnzoGrn/Vermines/releases/download/v2.4.1/Vermines.exe)``` at this location you can downlad 
+vermines.exe.
 
-```
-
-[https://github.com/EnzoGrn/Vermines/releases/tag/v2.4.1](https://github.com/EnzoGrn/Vermines/releases/tag/v2.4.1)
-
-```
-
-Hero section media requirements:
+### Completing the lasts fields
 
 | Media | Notes |
 |---|---|
 | Background | Large resolution (used as page hero banner) |
 | Game Illustration (PNG) | Example: 1280 × 720, landscape |
 
-Both must be uploaded to:
-
-```
-
-games/<game-name>/
-
-```
+Both must be uploaded to: ```games/<game-name>/```
 
 ---
 
