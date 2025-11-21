@@ -1,4 +1,3 @@
-```markdown
 # 📚 Strapi Documentation — OMGG Website & Backend
 
 This documentation explains how **Strapi works within the OMGG ecosystem**, how to create and manage content, and how to properly organize assets in the media library.  
@@ -406,4 +405,3 @@ With this foundation you can now:
 If unsure, read existing examples (e.g., existing games or homepage structure) and adapt them accordingly.
 
 ---
-```
