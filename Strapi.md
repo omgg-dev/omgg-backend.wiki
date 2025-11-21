@@ -1,0 +1,409 @@
+```markdown
+# 📚 Strapi Documentation — OMGG Website & Backend
+
+This documentation explains how **Strapi works within the OMGG ecosystem**, how to create and manage content, and how to properly organize assets in the media library.  
+It is designed for technical and non-technical contributors who need to update or add content without touching the source code.
+
+---
+
+# 📖 What is Strapi?
+
+**Strapi** is an open-source **Headless CMS** that allows you to:
+
+- Create structured content (games, pages, media, etc.)
+- Manage it through a visual interface
+- Serve the content via REST or GraphQL to your website or applications
+- Enable non-developers to update content without modifying the code
+
+Within OMGG, Strapi powers the **backend of the website**, providing dynamic and multilingual content pulled directly by the Next.js frontend.
+
+---
+
+# 🧱 Content Type Builder
+
+The **Content Type Builder** in Strapi allows administrators to:
+
+- Create new content structures (single types, collection types, components)
+- Add fields (text, media, relations, dynamic zones, etc.)
+- Configure advanced settings such as internationalization
+
+📍 Access it in the Strapi dashboard:
+
+> **Content-Type Builder**  
+>  
+> *(screenshot placeholder)*  
+> 👉 **[INSERT SCREENSHOT HERE]**
+
+---
+
+# 📂 Content Manager
+
+The **Content Manager** is where users **create, edit, translate, and publish content** based on the structures defined in the Content Type Builder.
+
+Navigate to:
+
+> **Content Manager**  
+>  
+> *(screenshot placeholder)*  
+> 👉 **[INSERT SCREENSHOT HERE]**
+
+Here you can:
+
+- Edit entries (like games, pages, platforms, genres…)
+- Save drafts or publish content
+- Create content for multiple languages
+
+---
+
+# 🖼 Media Library
+
+The **Media Library** stores all uploads:
+
+- Images (PNG, JPG, WEBP, GIF, etc.)
+- Files (ZIP, EXE, APK, etc.)
+- Videos
+
+To keep things clean and manageable, we use an organized folder tree.
+
+---
+
+## 📁 Asset Folder Structure
+
+Assets must be uploaded into the correct folders depending on the project.  
+Here is the recommended structure inside Strapi:
+
+```
+
+/
+├── games
+│   ├── <game-name>
+│   │   ├── gallery
+│   │   ├── hero
+│   │   ├── illustration
+│   │   └── …
+├── icons
+├── global
+└── other
+
+```
+
+Having consistent organization makes it much easier for both the backend and frontend to retrieve the correct files via predictable paths.
+
+📍 *(Screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+---
+
+# 🚫 Deployment Section
+
+The **Deployment** section visible in Strapi’s navbar is **not used in our setup**, because deployment is handled through:
+
+- Docker
+- VPS automation
+- CI/CD pipelines
+
+Feel free to ignore that section.
+
+---
+
+# 🧩 Creating a New Single Type
+
+A **Single Type** in Strapi represents content that exists **only once**, such as:
+
+- Homepage
+- About page
+- Contact page
+
+It provides:
+
+- Full control via UI
+- Multilingual support
+- Ability to change page content **without editing code**
+
+---
+
+## 🛠 Creating the Single Type
+
+1. Go to:
+
+> **Content-Type Builder**  
+> *(screenshot placeholder)*  
+> 👉 **[INSERT SCREENSHOT HERE]**
+
+2. Click **`+` next to “Single Types”**
+3. Give it a name — e.g., `Home Page`, `Contact`, `Legal`
+
+Now you can add fields such as:
+
+- Text
+- Rich text
+- Media
+- Relations
+- Boolean
+- etc.
+
+---
+
+# 💠 Using Dynamic Zones
+
+If you need more flexibility:
+
+- Add a **Dynamic Zone**
+- This allows you to mix different predefined blocks on the page
+
+📍 Example: a homepage might include:
+
+- Hero banner  
+- About section  
+- Game carousel  
+- Newsletter form
+
+*(screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+## What is a Dynamic Zone?
+
+A **Dynamic Zone** is a flexible area where editors can choose which components appear and in which order.  
+You can:
+
+- Reuse existing components, or
+- Create new ones
+
+When creating new components:
+
+### Naming convention
+
+```
+
+<name>Section
+
+```
+
+Example:
+
+- `HeroSection`
+- `NewsletterSection`
+
+After creating a new frontend block, you may need to register it inside:
+
+> `dynamicBlockBuilder` in the **OMGG Website codebase**  
+👉 *(Insert link later)*
+
+---
+
+# 📝 Filling the Content
+
+Once the structure is created:
+
+1. Go to:
+
+> **Content Manager**  
+> *(screenshot placeholder)*  
+> 👉 **[INSERT SCREENSHOT HERE]**
+
+2. Select your new Single Type
+3. Enter the content
+4. Click **Save**
+
+⚠ **Important**:  
+Save often! If your session expires, you may lose unsaved changes.
+
+---
+
+# 🌍 Internationalization (i18n)
+
+You can create translated versions of any Single Type.
+
+## Enable i18n for the Type
+
+1. Go back to **Content-Type Builder**
+2. Open your Single Type
+3. Go to **Advanced Settings**
+4. Enable **Internationalization**
+
+*(screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+---
+
+## Creating Translations
+
+1. Return to **Content Manager**
+2. Select your entry
+3. In the top-right corner, click:
+
+> `+ Add new locale`
+
+*(screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+### Speeding up translation
+
+Click the **💗 “copy fields” icon** to duplicate content from another language.  
+Then just translate text values instead of recreating everything.
+
+---
+
+# 🎮 Creating a New Game Entry (Full Example)
+
+Go to:
+
+> **Content Manager → Game → Create new**
+
+Because games reference other types, you may need to create:
+
+- Platforms
+- Genres
+- Galleries
+- Download entries
+
+Below is the step-by-step process.
+
+---
+
+# 🕹 Creating a New Platform
+
+Platforms are **not translated**, so no i18n needed.
+
+Fields include:
+
+- Name
+- Logo or icon
+- Optional link for later usage
+
+For icons, we use **React Icons**.  
+Find the correct identifier here:
+
+- https://react-icons.github.io/react-icons/icons/ri/
+- https://react-icons.github.io/react-icons/icons/fa6/
+- https://react-icons.github.io/react-icons/icons/si/
+
+Example:
+
+```
+
+ri-steam-fill
+
+```
+
+When saved, the frontend will process the icon automatically.
+
+---
+
+# 🏷 Creating a New Genre
+
+If a genre does not exist:
+
+1. Create a new entry
+2. **Enable internationalization**
+3. Add entries for each language
+
+Slug rules:
+
+```
+
+lowercase
+spaces → underscores
+
+```
+
+Example:
+
+```
+
+first_person_shooter
+
+```
+
+Once created, assign it to your game entry.
+
+---
+
+# 🖼 Creating the Gallery
+
+Images should be stored properly in the media library:
+
+```
+
+games/<game-name>/gallery
+
+```
+
+Examples of accepted media:
+
+- `.gif`
+- `.webp`
+- `.png`
+- `.jpg`
+
+*(screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+---
+
+# ⬇ Creating the Download Entry
+
+A download entry represents the **link used to download the game**.
+
+Example (from Vermines):
+
+```
+
+[https://github.com/EnzoGrn/Vermines/releases/tag/v2.4.1](https://github.com/EnzoGrn/Vermines/releases/tag/v2.4.1)
+
+```
+
+Hero section media requirements:
+
+| Media | Notes |
+|---|---|
+| Background | Large resolution (used as page hero banner) |
+| Game Illustration (PNG) | Example: 1280 × 720, landscape |
+
+Both must be uploaded to:
+
+```
+
+games/<game-name>/
+
+```
+
+---
+
+# 🌍 Adding a New Language to Strapi
+
+1. Go to:
+
+> **Settings → Internationalization**
+
+2. Click **Add new locale**
+3. Select the new language  
+4. Save
+
+*(screenshot placeholder)*  
+👉 **[INSERT SCREENSHOT HERE]**
+
+Now you can translate any entry into the new language.
+
+---
+
+# 🎯 Final Notes
+
+You now know how to:
+
+- Create Single Types
+- Use Dynamic Zones
+- Manage i18n
+- Create structured content (like games)
+- Properly store media in the library
+
+With this foundation you can now:
+
+- Add new pages
+- Create new game entries
+- Expand content types based on project needs
+
+If unsure, read existing examples (e.g., existing games or homepage structure) and adapt them accordingly.
+
+---
+```
