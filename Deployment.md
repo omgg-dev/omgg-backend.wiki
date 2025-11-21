@@ -72,3 +72,16 @@ Once your .env file is configured, contact a Strapi administrator and request:
 - Access to the Strapi admin dashboard
 - Your login credentials (you may receive an email invitation to set your password)
 You will need these credentials once the backend is running locally.
+
+## 3️⃣ Start Docker (Local Development)
+
+Run the following command in the root folder to start the backend:
+```bash
+docker compose --env-file .env -f docker-compose.yml up postgresql strapiDev
+```
+
+If you want to run containers in the background, add the ```-d``` flag:
+
+## 4️⃣ Access Strapi
+
+Once the container is running, open the [**Admin Panel**](http://localhost:1337/admin). Login using the credentials you received from the admin team.
