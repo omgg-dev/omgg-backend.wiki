@@ -18,7 +18,7 @@ Below is an overview of the main files used for development and production:
 └── docker-compose.yml
 ```
 
-Most of these files are self-documented, so do not hesitate to open and explore them if you want to understand how the system works.
+Most of these files are self-documented, so do not hesitate to open and explore them if you want to understand how they work.
 
 ---
 
