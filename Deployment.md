@@ -1,6 +1,6 @@
 # 📦 OMGG Backend — Deployment & Infrastructure Documentation
 
-This documentation explains how the OMGG backend is structured and deployed using **Docker**, **docker-compose**, and a **CI/CD pipeline**, on a VPS hosted by **Epitech**.
+This documentation explains how the OMGG backend is structured and deployed using **Docker**, **docker-compose**, and a **CI/CD pipeline**, on an hosted VPS.
 
 ---
 
