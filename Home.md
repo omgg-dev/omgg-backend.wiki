@@ -1,1 +1,4 @@
-Welcome to the omgg-backend wiki!
+# 👋 Welcome to the OMGG - Website documentation
+
+Welcome to the wiki of the [**OMGG - Backend**](https://github.com/omgg-dev/omgg-backend) repository, the official backend of the OMGG (One More Good Games) studio.
+
