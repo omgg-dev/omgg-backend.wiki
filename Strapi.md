@@ -287,7 +287,7 @@ Examples of accepted media:
 
 A download entry represents the **link used to download the game**.
 
-Example (from Vermines): ```[Github Link](https://github.com/EnzoGrn/Vermines/releases/download/v2.4.1/Vermines.exe)``` at this location you can downlad 
+Example (from Vermines): [Github Link](https://github.com/EnzoGrn/Vermines/releases/download/v2.4.1/Vermines.exe) at this location you can download 
 vermines.exe.
 
 ### Completing the lasts fields
@@ -301,7 +301,7 @@ Both must be uploaded to: ```games/<game-name>/```
 
 ---
 
-# 🌍 Adding a New Language to Strapi
+## 🌍 Adding a New Language to Strapi
 
 1. Go to:
 
@@ -311,14 +311,11 @@ Both must be uploaded to: ```games/<game-name>/```
 3. Select the new language  
 4. Save
 
-*(screenshot placeholder)*  
-👉 **[INSERT SCREENSHOT HERE]**
-
 Now you can translate any entry into the new language.
 
 ---
 
-# 🎯 Final Notes
+## 🎯 Final Notes
 
 You now know how to:
 
