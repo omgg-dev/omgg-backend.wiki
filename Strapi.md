@@ -159,7 +159,7 @@ You must specify the ```Layout``` category if it is a component. Please refer to
 After creating a new frontend block, you may need to register it inside:
 
 > `dynamicBlockBuilder` in the **OMGG Website codebase**  
-👉 *(Insert link later)*
+[OMGG - Website Strapi Integration Wiki](https://github.com/EnzoGrn/OMGG-Website/wiki/Strapi-Integration)
 
 ---
 
